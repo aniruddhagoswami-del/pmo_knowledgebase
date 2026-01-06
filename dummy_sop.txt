@@ -1,0 +1,41 @@
+Standard Operating Procedure: Project Deployment
+SOP ID: PROJ-DEP-001
+Version: 1.0
+Date: 2023-10-27
+
+1. Purpose
+To ensure a consistent and error-free deployment process for all project deliverables.
+
+2. Scope
+This SOP applies to all software projects managed by the Delivery Team.
+
+3. Responsibilities
+- Project Manager: Approves the deployment plan.
+- Tech Lead: Executes the deployment.
+- QA Lead: Verifies the deployment.
+
+4. Procedure
+
+4.1 Pre-Deployment
+- Ensure all code is committed to the 'main' branch.
+- Run the full regression test suite.
+- Create a backup of the production database.
+- Obtain sign-off from the Project Manager.
+
+4.2 Deployment
+- Enable maintenance mode on the production server.
+- Pull the latest code from the repository.
+- Run database migrations.
+- Restart the application server.
+- Disable maintenance mode.
+
+4.3 Post-Deployment
+- Verify critical application flows (Login, Dashboard, Reports).
+- Monitor server logs for errors for 1 hour.
+- Send a deployment completion email to stakeholders.
+
+5. Emergency Rollback
+If critical errors are found within 1 hour of deployment:
+- Revert the code to the previous stable tag.
+- Restore the database from the backup.
+- Notify stakeholders of the rollback.

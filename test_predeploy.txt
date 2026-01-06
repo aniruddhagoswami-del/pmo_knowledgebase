@@ -1,0 +1,7 @@
+Standard Operating Procedure: Pre-Deployment Checklist
+    
+4.1 Pre-Deployment Steps:
+- Ensure all code is committed to the 'main' branch
+- Run the full regression test suite
+- Create a backup of the production database
+- Obtain sign-off from the Project Manager

@@ -1,0 +1,1 @@
+This is a Standard Operating Procedure (SOP) for Project Alpha. Rule 1: Always check the logs.
